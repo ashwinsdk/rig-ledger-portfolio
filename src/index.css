@@ -1,0 +1,204 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+body {
+    @apply font-sans antialiased text-gray-800 bg-gray-50;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Prevent horizontal overflow */
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+#root {
+    overflow-x: hidden;
+}
+
+/* Glass effect utilities */
+.glass {
+    @apply bg-white/80 backdrop-blur-md;
+}
+
+.glass-dark {
+    background: rgba(37, 43, 73, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Gradient text */
+.gradient-text {
+    background: linear-gradient(90deg, #252B49, #315D9A, #618DCE);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-gray-100 rounded-full;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-primary-400 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary-500;
+}
+
+/* Horizontal scroll container */
+.scroll-snap-x {
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+}
+
+.scroll-snap-center {
+    scroll-snap-align: center;
+}
+
+/* Focus styles for accessibility */
+:focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary-500;
+}
+
+/* Skip link for accessibility */
+.skip-link {
+    @apply absolute -top-10 left-4 bg-primary-600 text-white px-4 py-2 rounded-md z-50 transition-all;
+}
+
+.skip-link:focus {
+    @apply top-4;
+}
+
+/* Phone mockup styles */
+.phone-mockup {
+    @apply relative;
+    perspective: 1000px;
+}
+
+/* Android phone frame */
+.android-phone-frame {
+    @apply relative bg-gray-900 rounded-[1.5rem] p-1.5 shadow-2xl;
+    transform-style: preserve-3d;
+}
+
+.android-phone-screen {
+    @apply rounded-[1.25rem] overflow-hidden bg-white;
+}
+
+/* Legacy iPhone styles (keeping for reference) */
+.phone-frame {
+    @apply relative bg-gray-900 rounded-[3rem] p-2 shadow-2xl;
+    transform-style: preserve-3d;
+}
+
+.phone-screen {
+    @apply rounded-[2.5rem] overflow-hidden bg-white;
+}
+
+/* Card tilt effect */
+.card-tilt {
+    transform-style: preserve-3d;
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-tilt:hover {
+    transform: perspective(1000px) rotateX(2deg) rotateY(-2deg) translateY(-4px);
+}
+
+/* Ripple effect */
+.ripple {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+}
+
+.ripple:active::after {
+    width: 200px;
+    height: 200px;
+    opacity: 0;
+    transition: width 0.3s ease-out, height 0.3s ease-out, opacity 0.3s ease-out;
+}
+
+/* Lightbox overlay */
+.lightbox-overlay {
+    @apply fixed inset-0 bg-black/90 z-50 flex items-center justify-center;
+}
+
+/* Counter animation */
+@property --num {
+    syntax: '<integer>';
+    initial-value: 0;
+    inherits: false;
+}
+
+.counter {
+    animation: counter 2s ease-out forwards;
+    counter-reset: num var(--num);
+}
+
+.counter::after {
+    content: counter(num);
+}
+
+@keyframes counter {
+    from {
+        --num: 0;
+    }
+}
+
+/* Lazy load fade in */
+.lazy-load {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.lazy-load.loaded {
+    opacity: 1;
+}

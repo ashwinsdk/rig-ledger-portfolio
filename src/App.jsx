@@ -11,10 +11,10 @@ import Lightbox from './components/Lightbox'
 
 // Configuration - Update these URLs with your actual links
 export const CONFIG = {
-    apkUrl: 'https://github.com/ashwinsdk/rig-ledger/releases/download/v1.0.4/app-release.apk',
+    apkUrl: 'https://github.com/ashwinsdk/rig-ledger/releases/download/v1.0.5/app-release.apk',
     repoUrl: 'https://github.com/ashwinsdk/rig-ledger',
     releasesUrl: 'https://github.com/ashwinsdk/rig-ledger/releases',
-    version: '1.0.4',
+    version: '1.0.5',
 }
 
 function App() {

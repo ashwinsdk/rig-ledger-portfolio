@@ -10,7 +10,19 @@ import {
     ChevronRightIcon
 } from './icons/Icons'
 
+
+
 const changelog = [
+    {
+        version: '1.0.5',
+        date: '2026-01-01',
+        changes: [
+            'Fixed UI being hidden by mobile navigation bars with edge-to-edge display',
+            'Fixed Google Drive error',
+            'Updated About section developer GitHub contact',
+            'Minor bug fixes',
+        ],
+    },
     {
         version: '1.0.4',
         date: '2026-01-01',

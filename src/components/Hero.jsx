@@ -134,14 +134,6 @@ export default function Hero({ reducedMotion }) {
                             <div className="android-phone-frame w-[220px] sm:w-[280px] lg:w-[320px] animate-float">
                                 {/* Android status bar area */}
                                 <div className="absolute top-1.5 sm:top-2 left-0 right-0 h-5 sm:h-6 flex items-center justify-between px-3 sm:px-4 z-10">
-                                    <div className="flex items-center gap-1">
-                                        <div className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-gray-600" />
-                                    </div>
-                                    <div className="flex items-center gap-0.5 sm:gap-1">
-                                        <div className="w-2.5 sm:w-3 h-1.5 sm:h-2 rounded-sm bg-gray-600" />
-                                        <div className="w-2.5 sm:w-3 h-1.5 sm:h-2 rounded-sm bg-gray-600" />
-                                        <div className="w-3 sm:w-4 h-1.5 sm:h-2 rounded-sm bg-gray-600" />
-                                    </div>
                                 </div>
 
                                 {/* Screen */}
@@ -170,11 +162,11 @@ export default function Hero({ reducedMotion }) {
                                 </div>
 
                                 {/* Android navigation bar */}
-                                <div className="absolute bottom-1.5 left-1/2 -translate-x-1/2 flex items-center gap-6">
+                                {/* <div className="absolute bottom-1.5 left-1/2 -translate-x-1/2 flex items-center gap-6">
                                     <div className="w-4 h-4 border-2 border-gray-600 rounded-sm" />
                                     <div className="w-4 h-4 rounded-full border-2 border-gray-600" />
                                     <div className="w-0 h-0 border-l-[8px] border-l-gray-600 border-y-[6px] border-y-transparent" />
-                                </div>
+                                </div> */}
                             </div>
 
                             {/* Play/Pause button */}

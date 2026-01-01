@@ -101,12 +101,12 @@ export default function Lightbox({ image, onClose, reducedMotion }) {
                 <div className="relative bg-gray-900 rounded-[1.5rem] p-1.5 shadow-2xl mx-auto" style={{ maxWidth: '320px' }}>
                     {/* Android status bar */}
                     <div className="absolute top-2 left-0 right-0 h-5 flex items-center justify-between px-4 z-10">
-                        <div className="w-2 h-2 rounded-full bg-gray-700" />
+                        {/* <div className="w-2 h-2 rounded-full bg-gray-700" />
                         <div className="flex items-center gap-1">
                             <div className="w-3 h-2 rounded-sm bg-gray-700" />
                             <div className="w-3 h-2 rounded-sm bg-gray-700" />
                             <div className="w-4 h-2 rounded-sm bg-gray-700" />
-                        </div>
+                        </div> */}
                     </div>
 
                     {/* Screen */}
@@ -122,11 +122,11 @@ export default function Lightbox({ image, onClose, reducedMotion }) {
                     </div>
 
                     {/* Android navigation bar */}
-                    <div className="absolute bottom-1.5 left-1/2 -translate-x-1/2 flex items-center gap-6">
+                    {/* <div className="absolute bottom-1.5 left-1/2 -translate-x-1/2 flex items-center gap-6">
                         <div className="w-3.5 h-3.5 border-2 border-gray-600 rounded-sm" />
                         <div className="w-3.5 h-3.5 rounded-full border-2 border-gray-600" />
                         <div className="w-0 h-0 border-l-[7px] border-l-gray-600 border-y-[5px] border-y-transparent" />
-                    </div>
+                    </div> */}
                 </div>
 
                 {/* Image info */}

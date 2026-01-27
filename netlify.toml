@@ -1,0 +1,13 @@
+# Netlify configuration file for React + Vite + static assets
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Ensure static assets in public/ are served correctly
+[context.production.environment]
+  VITE_PUBLIC_DIR = "public"

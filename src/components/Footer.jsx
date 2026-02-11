@@ -24,7 +24,8 @@ export default function Footer() {
                     {/* Brand */}
                     <div className="col-span-2 md:col-span-1">
                         <a href="#" className="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4 group">
-                            <Logo className="w-8 h-8 sm:w-10 sm:h-10 transition-transform group-hover:scale-110" />
+                            {/* <Logo className="w-8 h-8 sm:w-10 sm:h-10 transition-transform group-hover:scale-110" /> */}
+
                             <span className="font-semibold text-lg sm:text-xl">RigLedger</span>
                         </a>
                         <p className="text-gray-400 text-xs sm:text-sm leading-relaxed mb-3 sm:mb-4">

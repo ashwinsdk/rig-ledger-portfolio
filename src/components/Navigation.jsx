@@ -36,8 +36,8 @@ export default function Navigation() {
             >
                 <div
                     className={`flex items-center justify-between rounded-2xl px-4 py-3 transition-all duration-300 ${isScrolled
-                            ? 'bg-white/80 backdrop-blur-md shadow-glass'
-                            : 'bg-transparent'
+                        ? 'bg-white/80 backdrop-blur-md shadow-glass'
+                        : 'bg-transparent'
                         }`}
                     style={{
                         background: isScrolled
@@ -51,7 +51,7 @@ export default function Navigation() {
                         className="flex items-center gap-3 group"
                         aria-label="RigLedger Home"
                     >
-                        <Logo className="w-10 h-10 transition-transform duration-200 group-hover:scale-110" />
+                        {/* <Logo className="w-10 h-10 transition-transform duration-200 group-hover:scale-110" /> */}
                         <span className="font-semibold text-lg bg-gradient-brand bg-clip-text text-transparent">
                             RigLedger
                         </span>
